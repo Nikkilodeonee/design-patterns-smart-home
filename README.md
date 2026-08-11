@@ -1,6 +1,6 @@
 # Smart Home Automation — Design Patterns in Java
 
-A console-based smart home simulator that coordinates household devices in response to lifecycle events. The codebase demonstrates six classic Gang-of-Four design patterns working together in a cohesive domain model.
+A console-based smart home simulator that coordinates household devices in response to lifecycle events. The codebase demonstrates seven classic Gang-of-Four design patterns working together in a cohesive domain model.
 
 ## Overview
 
@@ -126,4 +126,4 @@ This project is licensed under the MIT License — see [LICENSE](LICENSE).
 
 ## Author
 
-**[Nikkilodeonee](https://github.com/Nikkilodeonee)**
+**Roman Sushkin** — [GitHub](https://github.com/Nikkilodeonee)
